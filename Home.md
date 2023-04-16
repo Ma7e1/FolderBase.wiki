@@ -1,1 +1,1 @@
-Welcome to the FolderBase wiki!
+Welcome to the FolderBase wiki! [Click here to see library usage.](https://github.com/Ma7e1/FolderBase/wiki/Uses)

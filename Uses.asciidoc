@@ -16,6 +16,6 @@ Ok! Now we will need to get the data and display it.
 if folderbase.ishere(name):
    data = folderbase.read(name).split(',')
    print("Age:", data[0])
-   print("Favorite color:", dat[1])
+   print("Favorite color:", data[1])
 else:
    print("There is no", name, ".")`

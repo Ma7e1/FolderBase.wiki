@@ -4,7 +4,7 @@ Now, let's make a simple form to collect data. Do not forget to always add at th
 
 `name = input("What's your name?\n")
 try:
-   age = int(input("What's your age?\n"))<br />
+   age = int(input("What's your age?\n"))
 except:
    print("You may only put numbers there!")
 color = input("What's your favorite color?\n")

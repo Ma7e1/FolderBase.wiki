@@ -1,0 +1,21 @@
+After creating the folder and everything, you will need to include folderbase.
+`import folderbase`
+Now, let's make a simple form to collect data. Do not forget to always add at the top the import!
+
+`name = input("What's your name?\n")
+try:
+   age = int(input("What's your age?\n"))<br />
+except:
+   print("You may only put numbers there!")
+color = input("What's your favorite color?\n")
+folderbase.write(name, str(age)+","+color)`
+
+Ok! Now we will need to get the data and display it.
+
+`name = input("What's the person's name?\n")
+if folderbase.ishere(name):
+   data = folderbase.read(name).split(',')
+   print("Age:", data[0])
+   print("Favorite color:", dat[1])
+else:
+   print("There is no", name, ".")`

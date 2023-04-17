@@ -7,6 +7,7 @@ try:
    age = int(input("What's your age?\n"))
 except:
    print("You may only put numbers there!")
+   quit(0)
 color = input("What's your favorite color?\n")
 folderbase.write(name, str(age)+","+color)`
 
